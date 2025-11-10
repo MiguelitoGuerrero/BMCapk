@@ -1,0 +1,47 @@
+name: ecommerce_app
+description: "Don't Blame The Kids Apparel Co."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: 2.4.0
+  firebase_core: ^4.2.0
+  firebase_auth: ^6.1.2
+  provider: ^6.1.2
+  cloud_firestore: ^6.1.0
+  intl: ^0.20.2
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/img/
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/img/appstore.png        # keep for pre-Android 12 / iOS
+  android_gravity: center
+  android_12:
+    color: "#000000"
+    image: assets/img/appstore.png
+    android_gravity: center
+  web: true
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/img/appstore.png"
+  min_sdk_android: 21
